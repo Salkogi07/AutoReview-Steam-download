@@ -32,7 +32,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
-.page { max-width: 1120px; margin: 0 auto; padding: 64px 80px 72px; }  /* 앱과 같은 본문 폭 960px */
+.page { max-width: 1120px; margin: 0 auto; padding: 48px 80px 72px; }  /* 앱과 같은 본문 폭 960px */
 
 h1 { font-size: clamp(2.2rem, 5vw, 3rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 16px; }
 
@@ -64,6 +64,11 @@ h1 { font-size: clamp(2.2rem, 5vw, 3rem); font-weight: 700; line-height: 1.2; le
 .note { color: var(--dim); font-size: .88rem; margin: 12px 0 0; }
 .note b { color: var(--ink); font-weight: 600; }
 
+/* 첫 화면의 주인공: 실제 프로그램 창. 본문 폭(960)보다 넓게 1120까지 */
+.hero-shot { margin: 40px -80px 0; }
+.hero-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.hero-shot figcaption { color: var(--dim); font-size: .9rem; margin-top: 14px; text-align: center; }
+
 /* 앱의 구역 제목: 위에 가는 선 */
 .sec { font-size: 1.25rem; font-weight: 700; margin: 64px 0 4px; padding-top: 32px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
 section { scroll-margin-top: 24px; }
@@ -90,6 +95,7 @@ section { scroll-margin-top: 24px; }
 
 @media (max-width: 900px) {
   .page { padding-left: 40px; padding-right: 40px; }
+  .hero-shot { margin-left: 0; margin-right: 0; }
   .steps { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px) {
